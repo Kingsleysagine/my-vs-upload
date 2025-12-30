@@ -1,0 +1,27 @@
+BelleVille Dental Website Project
+=================================
+
+This project is a responsive single-page dental clinic website with features like:
+- Service showcase
+- Product ratings
+- Patient testimonials
+- Visitor counter
+- Date/time/location ticker
+- Contact form with Google Maps integration
+
+Assumptions:
+- Visitor count uses browser localStorage (not a database).
+- Ratings are stored temporarily in the frontend (no backend integration).
+- Google Maps API requires internet access.
+
+Dependencies:
+- Bootstrap
+- jQuery
+- Owl Carousel
+- FontAwesome / IcoFont
+- Google Maps API
+
+Future Enhancements:
+- Online appointment booking system
+- Backend integration for storing ratings and messages
+- Admin dashboard for managing patients, services, and feedback
